@@ -1,11 +1,3 @@
-Dados sobrea empresa.
-
-História da empresa.
-
-Endereço Físico.
-
-contato para mensagens e telefone, Whatsapp
-
 ### Dados sobre a Empresa
 
 ### DESCRIÇÃO
