@@ -1,0 +1,1 @@
+Fazer com que o site tenha uma interação onde os clientes possam se cadastrar e fazer login para efetuar compras e fazer pedidos e fazer perguntas
