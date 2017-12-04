@@ -1,6 +1,6 @@
 # Assistência Técnica
 
-###  Solicitar Assistência Técnica
+###  Requerimento/Solicitar Assistência Técnica
 
 ###  Descrição
 Fazer com que os clientes possam solicitar assistência técnica pelo site. Dar um retorno para o Cliente que a mensagem foi enviada e um retorno da equipe de Funcionários o quanto antes.
