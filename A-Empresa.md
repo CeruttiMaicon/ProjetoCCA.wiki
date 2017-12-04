@@ -33,7 +33,7 @@ Apresentar a história da empresa, juntamente com o endereço físico, o contato
 3. O Usuário deve ter total liberdade para navegar pelo site.
 
 ### ESTRUTURAS DE DADOS
-1. Até aqui não é necessário nenhuma estrutura de dados direta pois não é necessário que o cliente esteja cadastrado ate o momento.
+1. [Nível de Acesso sem Cadastro](Sem-Cadastro-Acesso-Total-a-Visualização-no-Sistema)
 
 ### REGRAS DE NEGÓCIO
 
