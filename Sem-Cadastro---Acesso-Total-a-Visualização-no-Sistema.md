@@ -1,0 +1,2 @@
+1. Até aqui não é necessário nenhuma estrutura de dados direta pois não é necessário que o cliente esteja cadastrado ate o momento.
+2. É apenas uma parte do sistema de visualização não é necessário nenhum tipo de privilégios para ter acesso.
