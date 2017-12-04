@@ -18,7 +18,7 @@ Mostrar a pagina inicial do site junto com as suas funcionalidades.
 
 
 ### FLUXOS ALTERNATIVOS 
-** (A1) Fluxo Alternativo **
+**(A1) Fluxo Alternativo**
 1. Independente daqui o Usuário deve seguir para alguma logica de negocio, como logar, fazer compras, ou solicitar assistência técnica.
 
 
