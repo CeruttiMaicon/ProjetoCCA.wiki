@@ -3,34 +3,30 @@
 ###  Solicitar Assistência Técnica
 
 ###  Descrição
-Fazer com que os clientes possam solicitar assistência técnica pelo site. E receber um retorno que a mensagem foi enviada e um retorno da equipe de Funcionarios o quanto antes.
+Fazer com que os clientes possam solicitar assistência técnica pelo site. Dar um retorno para o Cliente que a mensagem foi enviada e um retorno da equipe de Funcionários o quanto antes.
 
 
 ### Atores
-1. Funcionário da secretaria 
+1. Clientes
+2. Funcionários
+3. Administradores
 
 ### Pré-condições
-1. [Cadastrar Aluno](Cadastrar-Aluno)
-2. [Cadastrar Turma](Cadastrar-Turma)
+1. Deve ser um Cliente Cadastrado.
+2. O Cliente deve estar logado em uma conta.
 
 ### Fluxo principal
-1. Usuário acessa a tela de enturmação
-2. Sistema mostra a seleção de turmas (apenas do ano letivo atual).
-3. Usuário seleciona turma desejada
-4. Sistema vai exibir alunos ja enturmados naquela turma(se houver)
-5. Usuário seleciona consulta de alunos
-6. Sistema exibe tela de alunos daquele curso
-7. Usuário seleciona aluno(s) a serem enturmados e clica no botão enturmar
-8. Validar RN1
-9. Validar RN2
-10. Validar RN3
-11. Sistema fecha tela de consulta de alunos
-12. Sistema vai atualizar a tela de enturmação
-13. Sistema atualiza o total de alunos matriculados
+1. Usuário acessa a tela de Assistência Técnica.
+2. O Cliente faz login.
+3. O Usuário manda a mensagem para a Assistência Técnica.
+4. É enviado uma mensagem para o e-mail do Cliente que acabou de solicitar a Assistência Técnica com a mensagem de "Assistencia Solicitada com sucesso!".
+5. É enviado um requerimento para os Funcionários no Sistema.
+6. Um dos funcionários deve responder ao cliente o mais breve possível.
+
 
 ### FLUXOS ALTERNATIVOS
 
-**Fluxo alternativo - passo 8
+**Fluxo alternativo
 
 1. Usuário seleciona mais alunos do que permite no cadastro da turma
 2. O sistema exibe mensagem "Limite de turma ultrapassado"
@@ -38,21 +34,20 @@ Fazer com que os clientes possam solicitar assistência técnica pelo site. E re
 
 ### ESTRUTURAS DE DADOS
 
-**(ENTURMAÇÃO)**
+**(Solicitar Assistência Técnica)**
 
-1. Turma
-2. Aluno
-3. Data
-4. Funcionário
+1. Nome Cliente.
+2. E-mail Cliente.
+3. Data de Envio do Requerimento de Assistência Técnica.
+4. Funcionário atendente.
 
 ### REGRAS DE NEGÓCIO
 
-**(RN1)** Validar limite de alunos por turma
-* Sistema deve consultar o limite de alunos por turma
-* Se o limite for ultrapassado, não permitir enturmação 
+**(RN1)** Quantidade Requerimentos.
+* O Cliente Pode Fazer nenhum, um ou vários requerimentos para a empresa.
+* Sem limites de Requerimentos por Cliente.
 
-**(RN2)** Validar dependências da biblioteca
-* Sistema não deve permitir enturmação de alunos que possuem débitos na biblioteca 
+**(RN2)** Mensagens
+* O Sistema deve obrigatoriamente enviar uma mensagem com a confirmação de envio de requerimento da Assistência Técnica.
+* O Funcionário deve obrigatoriamente responder ao Cliente pelo Sistema.
 
-**(RN3)** Validar dependência financeira
-* Sistema não deve permitir enturmação de alunos que possuem débitos financeiros
