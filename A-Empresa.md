@@ -15,6 +15,7 @@ Apresentar a história da empresa, juntamente com o endereço físico, o contato
 1. Clientes 
 2. Funcionarios
 3. Administradores
+
 (Todos os usuários tem acesso.)
 
 ### PRÉ-CONDIÇÕES
@@ -34,8 +35,3 @@ Apresentar a história da empresa, juntamente com o endereço físico, o contato
 
 ### ESTRUTURAS DE DADOS
 1. [Nível de Acesso sem Cadastro](Sem-Cadastro-Acesso-Total-a-Visualização-no-Sistema)
-
-### REGRAS DE NEGÓCIO
-
-**(R1)** Validar o nome da aluno
-- O sistema deve permitir o cadastro de alunos com um nome já existente, se eles tiverem uma matrícula diferente
